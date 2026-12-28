@@ -128,7 +128,7 @@ function renderStories() {
   });
   ordered.forEach((story) => {
     (categorySections.get(story.category) || []).forEach((index) => {
-      if (matchesBySection[index].length < 6) matchesBySection[index].push(story);
+      matchesBySection[index].push(story);
     });
   });
   sections.forEach((section, index) => {
